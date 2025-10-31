@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Kotlin notes.md",
+                "file": "Files.md",
                 "mode": "source",
                 "source": true
               },
               "icon": "lucide-file",
-              "title": "Kotlin notes"
+              "title": "Files"
             }
           }
         ]
@@ -94,7 +94,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "Kotlin notes.md",
+                "file": "Files.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -104,7 +104,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "Backlinks for Kotlin notes"
+              "title": "Backlinks for Files"
             }
           },
           {
@@ -113,12 +113,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "Kotlin notes.md",
+                "file": "Files.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "Outgoing links from Kotlin notes"
+              "title": "Outgoing links from Files"
             }
           },
           {
@@ -142,13 +142,13 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "Kotlin notes.md",
+                "file": "Files.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
-              "title": "Outline of Kotlin notes"
+              "title": "Outline of Files"
             }
           }
         ]
@@ -171,6 +171,7 @@
   },
   "active": "82d74ba7936d5692",
   "lastOpenFiles": [
-    "Kotlin notes.md"
+    "Kotlin notes.md",
+    "Files.md"
   ]
 }
