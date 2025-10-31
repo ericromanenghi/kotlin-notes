@@ -1,0 +1,1 @@
+My memory is not that good, and I find my self searching again and again for certain patterns, or how to do something in a idiomatic way (or I plainly have forgotten entirely how to do it altogether). So I decided to start this collection to keep track of my Kotlin learning journey, but also to have a place to come back a refresh my memory when I forget things.
